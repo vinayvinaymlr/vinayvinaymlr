@@ -14,6 +14,7 @@ I'm passionate about combining creativity, design and technology to build meanin
 
 - Adobe Photoshop
 - Adobe Illustrator
+
 -![Figma](https://img.shields.io/badge/Figma-Design-F24E1E?logo=figma&logoColor=white)
 - Adobe Premiere Pro
 - Adobe After Effects
