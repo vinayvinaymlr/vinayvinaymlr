@@ -21,7 +21,7 @@ I'm passionate about combining creativity, design and technology to build meanin
 ### Connect with Me
 
 - Portfolio: https://vinayrpoojary.myportfolio.com
-
+- LinkedIn: [Vinay R Poojary](https://www.linkedin.com/in/vinay-r-poojary-61152a365/)
 ---
 
 *Creating, learning and building something new every day.*
