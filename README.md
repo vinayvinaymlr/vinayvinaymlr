@@ -10,14 +10,15 @@ I'm passionate about combining creativity, design and technology to build meanin
 - 🤖 Exploring Artificial Intelligence
 - 🌱 Learning GitHub and Open Source
 
-### Tools & Technologies
+## Creative Tools & Technologies
 
-- Adobe Photoshop
-- Adobe Illustrator
-
--![Figma](https://img.shields.io/badge/Figma-Design-F24E1E?logo=figma&logoColor=white)
-- Adobe Premiere Pro
-- Adobe After Effects
+<p align="left">
+  <img src="https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white" />
+  <img src="https://img.shields.io/badge/Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
+  <img src="https://img.shields.io/badge/Premiere_Pro-9999FF?style=for-the-badge&logo=adobepremierepro&logoColor=white" />
+  <img src="https://img.shields.io/badge/After_Effects-9999FF?style=for-the-badge&logo=adobeaftereffects&logoColor=white" />
+</p>
 
 ### Connect with Me
 
