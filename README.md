@@ -1,2 +1,4 @@
-# vinayrpoojary
-My personal GitHub profile and portfolio.
+# My Profile
+## About Me
+**Graphic Designer**
+*Learning GitHub*
