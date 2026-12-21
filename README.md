@@ -24,7 +24,15 @@ I'm passionate about combining creativity, design and technology to build meanin
 </p>
 
 ### Connect with Me
-
+<p align="center">
+  <a href="https://www.instagram.com/vinay.offscript/" target="_blank">
+    <img
+      src="https://res.cloudinary.com/r9g7mmmq/image/upload/v1797856041/Connect_on_Instagram.png"
+      alt="Let's Connect on Instagram"
+      width="100%"
+    />
+  </a>
+</p>
 - Portfolio: https://vinayrpoojary.myportfolio.com
 - LinkedIn: [Vinay R Poojary](https://www.linkedin.com/in/vinay-r-poojary-61152a365/)
 ---
