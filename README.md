@@ -13,11 +13,14 @@ I'm passionate about combining creativity, design and technology to build meanin
 ## Creative Tools & Technologies
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white" />
-  <img src="https://img.shields.io/badge/Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white" />
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
-  <img src="https://img.shields.io/badge/Premiere_Pro-9999FF?style=for-the-badge&logo=adobepremierepro&logoColor=white" />
-  <img src="https://img.shields.io/badge/After_Effects-9999FF?style=for-the-badge&logo=adobeaftereffects&logoColor=white" />
+  <img src="https://res.cloudinary.com/r9g7mmmq/image/upload/v1797855135/Photoshop.svg" width="55" alt="Photoshop" />
+  <img src="https://res.cloudinary.com/r9g7mmmq/image/upload/v1797855135/Illustrator.svg" width="55" alt="Illustrator" />
+  <img src="https://res.cloudinary.com/r9g7mmmq/image/upload/v1797855135/Figma.svg" width="55" alt="Figma" />
+  <img src="https://res.cloudinary.com/r9g7mmmq/image/upload/v1797855173/Premiere_Pro.svg" width="55" alt="Premiere Pro" />
+  <img src="https://res.cloudinary.com/r9g7mmmq/image/upload/v1797855134/After_Effects.svg" width="55" alt="After Effects" />
+  <img src="https://res.cloudinary.com/r9g7mmmq/image/upload/v1797855135/Lightroom.svg" width="55" alt="Lightroom" />
+  <img src="https://res.cloudinary.com/r9g7mmmq/image/upload/v1797855135/Xd.svg" width="55" alt="Adobe XD" />
+  <img src="https://res.cloudinary.com/r9g7mmmq/image/upload/v1797855135/InDesign.svg" width="55" alt="InDesign" />
 </p>
 
 ### Connect with Me
